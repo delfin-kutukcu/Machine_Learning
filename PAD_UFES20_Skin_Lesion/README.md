@@ -3,8 +3,9 @@
 Term project for **YAP 470 / BİL 570 Machine Learning** (TOBB ETÜ, Fall 2026).
 Eight classifiers are compared for six-class skin lesion diagnosis from smartphone photographs, all on the **same patient-grouped 5-fold cross-validation** and one held-out patient-disjoint test set, with **macro-F1** as the main metric.
 
-📄 Final report (IEEE format): [`report/231101016_son_rapor.pdf`](report/231101016_son_rapor.pdf)
-💻 Notebook that produces every number, table and figure in the report: [`notebooks/231101016_son_rapor.ipynb`](notebooks/231101016_son_rapor.ipynb)
+- 📄 Final report (IEEE format): [`report/231101016_son_rapor.pdf`](report/231101016_son_rapor.pdf)
+- 💻 Notebook that produces every number, table and figure in the report: [`notebooks/231101016_son_rapor.ipynb`](notebooks/231101016_son_rapor.ipynb)
+- 🎥 5-minute video presentation: [youtu.be/Wn0JY8MOF4Y](https://youtu.be/Wn0JY8MOF4Y)
 
 ## Dataset
 [PAD-UFES-20](https://data.mendeley.com/datasets/zr7vgbcyr2) (CC BY 4.0): 2298 smartphone images, 1373 patients, 6 classes: BCC 845, ACK 730, NEV 244, SEK 235, SCC 192, MEL 52.
