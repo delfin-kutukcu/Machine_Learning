@@ -1,0 +1,14 @@
+\begin{tabular}{llcccc}
+\toprule
+Method & Input & CV macro-F1 & CV acc. & Test macro-F1 & Test acc. \\
+\midrule
+kNN & L2+PCA64 & 0.366 $\pm$ 0.031 & 0.432 & 0.372 & 0.419 \\
+Decision tree & raw 2048 & 0.283 $\pm$ 0.039 & 0.471 & 0.255 & 0.439 \\
+Random forest & raw 2048 & 0.444 $\pm$ 0.042 & 0.605 & 0.438 & 0.574 \\
+Gradient boosting & PCA64 & 0.413 $\pm$ 0.042 & 0.581 & 0.396 & 0.537 \\
+Linear SVM & raw 2048 & 0.505 $\pm$ 0.031 & 0.635 & 0.482 & 0.576 \\
+Logistic regression & L2 2048 & 0.505 $\pm$ 0.024 & 0.598 & 0.484 & 0.556 \\
+MLP & raw 2048 & 0.500 $\pm$ 0.046 & 0.570 & 0.540 $\pm$ 0.012 & 0.570 \\
+ResNet50 fine-tuned & image 224 & 0.524 $\pm$ 0.022 & 0.569 & 0.586 $\pm$ 0.013 & 0.601 \\
+\bottomrule
+\end{tabular}
