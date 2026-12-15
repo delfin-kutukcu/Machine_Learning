@@ -1,9 +1,7 @@
-<<<<<<< HEAD
 # Breast Cancer Classification Analysis
 
 ## Project Overview
 This project involves using various machine learning algorithms to classify tumors as either benign or malignant using the [Breast Cancer Wisconsin Dataset](https://www.kaggle.com/datasets/uciml/breast-cancer-wisconsin-data).
-->https://www.kaggle.com/datasets/uciml/breast-cancer-wisconsin-data
 
 ## Algorithms Used
 - **K-Nearest Neighbors (KNN)**
@@ -39,17 +37,3 @@ breast_cancer_classification/
 
 ## Data Source
 - [Breast Cancer Wisconsin Dataset (Kaggle)](https://www.kaggle.com/datasets/uciml/breast-cancer-wisconsin-data)
-
-=======
-# Machine Learning Projects
-
-This repository contains various Machine Learning projects demonstrating data exploration, preprocessing, visualization, model building, and evaluation.
-
----
-
-## 📁 Projects Overview:
-
-- **[ML Spotify Analysis](ML_Spotify_Analysis/README.md)**  
-  A complete analysis of Spotify song attributes using Linear Regression and statistical analysis.
-
-
